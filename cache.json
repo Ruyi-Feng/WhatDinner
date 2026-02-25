@@ -1,0 +1,134 @@
+[
+    {
+        "name": "文康",
+        "dist": 10,
+        "rating": 4,
+        "explored": 1
+    },
+    {
+        "name": "ugarden",
+        "dist": 10,
+        "rating": 4,
+        "explored": 1
+    },
+    {
+        "name": "十三姨",
+        "dist": 8,
+        "rating": 6,
+        "explored": 1
+    },
+    {
+        "name": "和民",
+        "dist": 8,
+        "rating": 8,
+        "explored": 1
+    },
+    {
+        "name": "红茶",
+        "dist": 6,
+        "rating": 8,
+        "explored": 1
+    },
+    {
+        "name": "尖东桥下酒吧日料",
+        "dist": 8,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "太兴",
+        "dist": 8,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "尖东Pizza",
+        "dist": 6,
+        "rating": 6,
+        "explored": 1
+    },
+    {
+        "name": "泰沾面",
+        "dist": 8,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "元气寿司",
+        "dist": 8,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "原记",
+        "dist": 8,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "Number 9",
+        "dist": 8,
+        "rating": 6,
+        "explored": 1
+    },
+    {
+        "name": "致富食堂",
+        "dist": 8,
+        "rating": 6,
+        "explored": 1
+    },
+    {
+        "name": "谭仔米线",
+        "dist": 7,
+        "rating": 7,
+        "explored": 1
+    },
+    {
+        "name": "k11 台湾面",
+        "dist": 4,
+        "rating": 7,
+        "explored": 0
+    },
+    {
+        "name": "韩式炸鸡",
+        "dist": 4,
+        "rating": 6,
+        "explored": 0
+    },
+    {
+        "name": "鬼金棒拉面",
+        "dist": 6,
+        "rating": 6,
+        "explored": 1
+    },
+    {
+        "name": "奥运日料",
+        "dist": 2,
+        "rating": 8,
+        "explored": 0
+    },
+    {
+        "name": "启德烤鸭",
+        "dist": 2,
+        "rating": 8,
+        "explored": 0
+    },
+    {
+        "name": "启德-老碗会",
+        "dist": 2,
+        "rating": 6,
+        "explored": 0
+    },
+    {
+        "name": "港岛-究极堂",
+        "dist": 1,
+        "rating": 8,
+        "explored": 0
+    },
+    {
+        "name": "VA食堂",
+        "dist": 10.0,
+        "rating": 3.0,
+        "explored": 1
+    }
+]
